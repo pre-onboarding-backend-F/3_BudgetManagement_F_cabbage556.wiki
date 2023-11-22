@@ -65,9 +65,9 @@ deleted_at | timestamp | 삭제날짜시간 |   | date
 id | uuid | PK |   | string
 monthly_expense_id | uuid | 월별 지출 FK |   | MonthlyExpense
 category_id | uuid | 카테고리 FK |   | Category
-date | int | 지출 일 |   | number
+date | int2 | 지출 일 |   | number
 memo | varchar | 지출 메모 |   | string
-amount | int | 카테고리 별 지출 금액 |   | number
+amount | int4 | 카테고리 별 지출 금액 |   | number
 excluding_in_total | boolean | 지출 금액 합계제외 여부 |   | boolean
 created_at | timestamp | 생성날짜시간 |   | date
 updated_at | timestamp | 수정날짜시간 |   | date
